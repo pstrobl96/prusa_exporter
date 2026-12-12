@@ -1,9 +1,7 @@
-# prusa_exporter
+# dotnet-cli-templates-sample
 
-**Security research placeholder.**
+This repository is being reconstructed.
 
-This repository URL is referenced by an official vendor page: https://grafana.com/blog/3d-printing-and-observability-how-prusa-research-monitors-its-huge-printer-farm-with-grafana/
+If you arrived here from developer.okta.com, note that the original sample content is being relocated.
 
-The original GitHub namespace  was re-registered solely to demonstrate
-broken-link/namespace hijacking and will be transferred or removed upon request.
-Nothing malicious is hosted here.
+(Neutral security-research placeholder.)
